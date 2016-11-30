@@ -1,6 +1,6 @@
 # Firefly and Firefly-libGDX
 
-- * [[Introduction]]
+* [[Introduction]]
  - Goals and Features
  - Setting Up
  - TODO
