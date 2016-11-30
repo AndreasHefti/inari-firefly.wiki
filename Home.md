@@ -1,7 +1,7 @@
 # Firefly and Firefly-libGDX
 
-Introduction
- Goals and Features
+- Introduction
+ - Goals and Features
  - Setting Up
  - 
 - Hello World
