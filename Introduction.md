@@ -8,7 +8,7 @@ The main idea of Firefly is to have a top-level 2D game API that comes with a in
 
 At this time there are three Firefly projects on gitHub. 
 
-- [The firefly-core project](https://github.com/Inari-Soft/inari-firefly) offers the core API with the entity-system and entity-components and some other useful systems and components for core features like asset-management, view and viewports, audio, animation, text, simple collision management and a view others.
+- [The firefly-core project](https://github.com/Inari-Soft/inari-firefly) offers the core API with the entity-system and entity-components and some other useful systems and components for core features like asset-management, view and viewports, audio, animation, text, simple collision management and a few others.
   The core API also defines the lower-level interfaces but has no implementations for this interfaces. Therefore the firefly-core API is independent from low-level API and can be implemented for different API's like [lwjgl](https://github.com/LWJGL/lwjgl) or [libGDX](https://github.com/libgdx/libgdx)
   If someone is interested in implementing the firefly API for a particular low level API, this is a good start point.
 
