@@ -1,4 +1,4 @@
-# Firefly and Firefly-libGDX
+# Firefly Component-Entity-System API for 2D Animations and Games
 
 - **[[Introduction]]**
  - [[Goals and Features]]
