@@ -10,5 +10,5 @@ To guarantee a god performance and because the id's of Components and Entities a
 
 The core implementation of the API is independent from lower level API. This means there are some interfaces defined in the package com.inari.firefly.system.external that delegates the work that must be done by a lower-level API. This interfaces can be implemented within a particular API like lwjgl or libGDX and also for a specific platform like desktop or Android. However currently there is only a reference implementation with libGDX for desktop in the firefly-libGDX project.
 
-But let's have a closer look to the core API starting with the Component.
+But let's have a closer look to the core API starting with [[The Context]].
 
