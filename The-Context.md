@@ -17,3 +17,4 @@ The FFContext is the single point of access to do the most needed operations for
 - And some other convenient functions that will be explained within its context later on
 
 For now just keep in mind that FFContext is your point of access to get or do things within the Firefly API.
+Next chapter is about [[Components]]
