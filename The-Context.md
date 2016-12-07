@@ -18,7 +18,7 @@ The FFContext is the single point of access to do the most needed operations for
 
 The variable name of FFContext should always be "context" so you can use it like:
 
-    context.getEntityComponent( [entityId], ETrasform.TYPE_KEY );
+    context.getEntityComponent( [entityId], ETransform.TYPE_KEY );
     context.notify( new MyEvent( someEventData ) );
 
 For now just keep in mind that FFContext is your point of access to get or do things within the Firefly API.
