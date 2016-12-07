@@ -10,9 +10,9 @@
 - [[Architecture Overview]]
  - [[The Context]]
  - Components
+ - Component Builder
  - Entites
  - Systems
- - Component Builder
  - Controller
  - Events
  - Low Level Interfaces
