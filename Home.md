@@ -8,7 +8,7 @@
 - Hello World
 
 - [[Architecture Overview]]
- - The FFContext
+ - The Context
  - Components
  - Entites
  - Systems
