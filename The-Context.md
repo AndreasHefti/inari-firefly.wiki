@@ -16,5 +16,9 @@ The FFContext is the single point of access to do the most needed operations for
 - Control Components and Entities life-cycle by activate/deactivate, dispose or delete Components and Entities by their id or name
 - And some other convenient functions that will be explained within its context later on
 
+The variable name of FFContext should always be "context" so you can use it like:
+
+    context.getEntityComponent( [entityId], ETrasform.TYPE_KEY );
+
 For now just keep in mind that FFContext is your point of access to get or do things within the Firefly API.
 Next chapter is about [[Components]]
