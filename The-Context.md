@@ -4,4 +4,14 @@ Some game framework API's have a static context where you can call global method
 
 This is convenient but not practical for testing and also not very dynamic.
 
-Therefore Firefly defines the FFContext that is instantiated on startup time and that is a singleton for a running Firefly application. The FFContext automatically get injected into Systems or Components when they are build or is given within interface method declarations and developer can access the FFContext everywhere as it would be with a static context.
+Therefore Firefly defines the FFContext that is initialized on startup time and a singleton for a running Firefly application. The FFContext automatically gets injected into Systems or Components when they are created or is given within interface method declarations and a developer can access the FFContext everywhere as it would be with a static context.
+
+The FFContext is the single point of access to do the most needed operations for accessing or managing the life-cycle of Systems, Components and Entites. Within the FFContext you can:
+
+- Access the lower-level interfaces like FFGraphics, FFAudio, FFTimer or FFInput
+- Access the Event-System by registering or dispose Event-Listener, fire events or managing event-pooling
+- Load or dispose Systems
+- Create new Components by getting a ComponentBuilder for specified Component types
+- Access existing Systems, Components and Entities within id or name
+- Control Components and Entities life-cycle by activate/deactivate, dispose or delete Components and Entities by their id or name
+- And some other convenient functions that will be explained within its context later on
