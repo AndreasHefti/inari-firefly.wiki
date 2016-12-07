@@ -15,3 +15,5 @@ The FFContext is the single point of access to do the most needed operations for
 - Access existing Systems, Components and Entities within id or name
 - Control Components and Entities life-cycle by activate/deactivate, dispose or delete Components and Entities by their id or name
 - And some other convenient functions that will be explained within its context later on
+
+For now just keep in mind that FFContext is your point of access to get or do things within the Firefly API.
