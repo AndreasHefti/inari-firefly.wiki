@@ -9,8 +9,8 @@
 
 - [[Architecture Overview]]
  - [[The Context]]
- - Components
- - Component Builder
+ - Components and Component Builder
+ - Aspects
  - Entites
  - Systems
  - Controller
