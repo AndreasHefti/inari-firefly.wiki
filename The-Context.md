@@ -22,4 +22,4 @@ The variable name of FFContext should always be "context" so you can use it like
     context.notify( new MyEvent( someEventData ) );
 
 For now just keep in mind that FFContext is your point of access to get or do things within the Firefly API.
-Next chapter is about [[Components]]
+Next chapter is about [[Components And Attributes]]
