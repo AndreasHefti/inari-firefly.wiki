@@ -9,7 +9,7 @@
 
 - [[Architecture Overview]]
  - [[The Context]]
- - Components
+ - [[Components And Attributes]]
  - Aspects
  - Entites
  - Systems
