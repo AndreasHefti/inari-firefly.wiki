@@ -66,3 +66,9 @@ Another big advantage of the Attribute interface is on building Component with t
             attributes.put( SOME_NAME, someName );
         }
     }
+
+...
+
+    int componentId = context.getComponentBuilder( SomeComponent.TYPE_KEY )
+        .set( SomeComponent.SOME_NAME, "A Name" )
+    .build();
