@@ -41,9 +41,6 @@ Another big advantage of the Attribute interface is on building Component with t
 
         // Defines an AttributeKey for the someName attribute of the Component
         public static final AttributeKey<String> SOME_NAME = new AttributeKey<String>( "someName", String.class, SomeComponent .class );
-        public static final AttributeKey<?>[] ATTRIBUTE_KEYS = new AttributeKey[] { 
-            NAME
-        }
         
         private String someName;
 
@@ -53,7 +50,7 @@ Another big advantage of the Attribute interface is on building Component with t
         @Override
         public final Set<AttributeKey<?>> attributeKeys() {
             Set<AttributeKey<?>> attributeKeys = super.attributeKeys();
-            attributeKeys.addAll( Arrays.asList( ATTRIBUTE_KEYS ) );
+            attributeKeys.add( SOME_NAME );
             return attributeKeys;
         }
 
