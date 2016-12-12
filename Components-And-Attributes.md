@@ -16,13 +16,14 @@ The ComponentId consists of a type that defines the base type of the Component a
 The attributeKeys method gives a Set of all AttributeKey's that a certain Component defines and with the methods fromAttributes and toAttributes this attributes can be set or get from a certain Component. This basic set of functionality allows it to get the information about what attributes a Component has and also to get or set the values of that attributes on the base level of the Component interface.
 This is for example convenient for an UI-Inspector that just can get the information about attributes and attributes values form the Component and also set the attributes values back to the Component on user interaction. But it is also convenient for the Component Builder Factory as we'll see later on.
 
-Fist let's have a closer look to the Attributes. An Attribute consists of a AttributeKey and a value. The AttributeKey is the identity of the Attribute and defines a name (String) the type of the value and the type of the Component where the Attribute belongs to.
+First let's have a closer look to the Attributes. An Attribute consists of a AttributeKey and a value. The AttributeKey is the identity of the Attribute and defines a name (String) the type of the value and the type of the Component where the Attribute belongs to.
 
 An AttributeMap contains (all) attributes for a Component. The AttributeMap gives some easy attribute value access methods for primitive types like int, boolean and so on. There are some other attribute value access methods that can be used in other cases that we'll discuss in chapter: TODO
 
-And finally Attributes is a collection of AttributeMap for many Components. Therefore the AttributeMap  also holds a ComponentId to specify to which Component instance the attributes in the AttributeMap belongs to. If the AttributeMap is not used within a Attributes collection the ComponentId is not needed.
+And finally Attributes is a collection of AttributeMap for many Components. But this is mostly needed for serializing the whole state of all Components. How to use Attributes is described in chapter [[XYZ]] 
 
-The following code gets all attributes from a Component instance into the attribute map and sets this attribute values to another Component instance of the same type.
+So the attributes interface is mainly to get attribute information and to set and get attribute values form Components.
+The following code for example gets all attributes from a Component instance into the attribute map and sets this attribute values to another Component instance of the same type. It copies the attributes from one Component instance to another:
 
     SomeComponent componentA;
     SomeComponent componentB;
@@ -31,4 +32,14 @@ The following code gets all attributes from a Component instance into the attrib
     componentA.toAttributes( attributeMap ); 
     componentB.fromAttributes( attributeMap );
 
-Usually the AttributeMap is not used directly, the Component Builders are dealing with it behind the scene when a Component is built. 
+Another big advantage of the Attribute interface is on building Component with the Component Builder API which I go to explain after a quick look at how a simple Component is implementing the Attributes interface:
+
+    public class SomeComponent extends SystemComponent {
+    
+        public static final SystemComponentKey<SomeComponent> TYPE_KEY = SystemComponentKey.create( SomeComponent.class );
+
+        public static final AttributeKey<String> SOME_ATTRIBUTE = new AttributeKey<String>( "someAttribute", String.class, SomeComponent .class );
+        public static final AttributeKey<?>[] ATTRIBUTE_KEYS = new AttributeKey[] { 
+            ATTRIBUTE
+        }
+        ...
