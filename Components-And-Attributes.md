@@ -35,11 +35,37 @@ The following code for example gets all attributes from a Component instance int
 Another big advantage of the Attribute interface is on building Component with the Component Builder API which I go to explain after a quick look at how a simple Component is implementing the Attributes interface:
 
     public class SomeComponent extends SystemComponent {
-        // This defines the Component type key for Components of type SomeComponent 
+
+        // Defines the Component type key for Components of type SomeComponent 
         public static final SystemComponentKey<SomeComponent> TYPE_KEY = SystemComponentKey.create( SomeComponent.class );
 
-        public static final AttributeKey<String> SOME_ATTRIBUTE = new AttributeKey<String>( "someAttribute", String.class, SomeComponent .class );
+        // Defines an AttributeKey for the someName attribute of the Component
+        public static final AttributeKey<String> SOME_NAME = new AttributeKey<String>( "someName", String.class, SomeComponent .class );
         public static final AttributeKey<?>[] ATTRIBUTE_KEYS = new AttributeKey[] { 
-            ATTRIBUTE
+            NAME
         }
+        
+        private String someName;
+
         ...
+
+        // Gets a Set of all AttributeKey's supported by this Component (includes also the once defined in the super classes
+        @Override
+        public final Set<AttributeKey<?>> attributeKeys() {
+            Set<AttributeKey<?>> attributeKeys = super.attributeKeys();
+            attributeKeys.addAll( Arrays.asList( ATTRIBUTE_KEYS ) );
+            return attributeKeys;
+        }
+
+        @Override
+        public final void fromAttributes( AttributeMap attributes ) {
+            super.fromAttributes( attributes );
+            someName = attributes.getValue( SOME_NAME, someName );
+        }
+
+        @Override
+        public final void toAttributes( AttributeMap attributes ) {
+            super.toAttributes( attributes );
+            attributes.put( SOME_NAME, someName );
+        }
+    }
