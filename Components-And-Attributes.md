@@ -35,7 +35,7 @@ The following code for example gets all attributes from a Component instance int
 Another big advantage of the Attribute interface is on building Component with the Component Builder API which I go to explain after a quick look at how a simple Component is implementing the Attributes interface:
 
     public class SomeComponent extends SystemComponent {
-    
+        // This defines the Component type key for Components of type SomeComponent 
         public static final SystemComponentKey<SomeComponent> TYPE_KEY = SystemComponentKey.create( SomeComponent.class );
 
         public static final AttributeKey<String> SOME_ATTRIBUTE = new AttributeKey<String>( "someAttribute", String.class, SomeComponent .class );
