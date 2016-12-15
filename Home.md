@@ -10,7 +10,7 @@
 - [[Architecture Overview]]
  - [[The Context]]
  - [[Components And Attributes]]
- - Aspects
+ - [[Aspects]]
  - Entites
  - Systems
  - Controller
