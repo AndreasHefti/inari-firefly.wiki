@@ -4,13 +4,13 @@ For a simple Example think about a game object like a space-ship that can have s
 
     public final static AspectGroup WEAPON_SYSTEM_ASPECTS = new AspectGroup( "WEAPON_SYSTEM_ASPECTS" );
 
-First we create the AspectGroup that defined the group for all Aspects of the different weapon-systems. This can be defines as a constant. Then we create the Aspects for that group. We can define the Aspects also within constants or Enum to have easy access to it.
+First we create the AspectGroup that defined the group for all Aspects of the different weapon-systems. This can be defines as a constant like showed above. Then we create the Aspects for that group. We can define the Aspects also within constants or Enum to have easy access to it.
 
     public final static Aspect WEAPON_A = WEAPON_SYSTEM_ASPECTS.createAspect( "WEAPON_A" );  
     public final static Aspect WEAPON_B = WEAPON_SYSTEM_ASPECTS.createAspect( "WEAPON_B" );  
     public final static Aspect WEAPON_C = WEAPON_SYSTEM_ASPECTS.createAspect( "WEAPON_C" );
 
-Or implemented as an Enum:
+Or implemented within an Enumeration:
 
     public enum WeaponSystemAspect implements Aspect {
         WEAPON_A,
@@ -66,3 +66,5 @@ Now a ship entity can make use of a specified ESpaceShip entity component where 
         ...
     }
  
+Now we have all to create different space-ship Entities each composed with a ESpaceShip Component that defines the attributes for the space-ship and one is our activated weapon-system aspect.
+Note that the AspectGroup created on the fist step is easily extendable by just defining a new Aspect for this group. So if we have a new weapon WEAPON_D. We can just add the declaration as it is described above with a additional constant or an additional enumeration constant. It is even possible to mix up the kind of declaration, using more then one enumeration within the same AspectGroup or doing the new declaration somewhere else in the code until the class that contains the declaration is loaded and initialized before the aspects of the group are used. But for a proper API one enumeration declaration or an constant declaration within one class is recommended.
