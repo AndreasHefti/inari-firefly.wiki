@@ -6,8 +6,8 @@ For a simple Example think about a game object like a space-ship that can have s
 
 First we create the AspectGroup that defined the group for all Aspects of the different weapon-systems. This can be defines as a constant. Then we create the Aspects for that group. We can define the Aspects also within constants or Enum to have easy access to it.
 
-`public final static Aspect WEAPON_A = WEAPON_SYSTEM_ASPECTS.createAspect( "WEAPON_A" );
- public final static Aspect WEAPON_B = WEAPON_SYSTEM_ASPECTS.createAspect( "WEAPON_B" );
+`public final static Aspect WEAPON_A = WEAPON_SYSTEM_ASPECTS.createAspect( "WEAPON_A" );  
+ public final static Aspect WEAPON_B = WEAPON_SYSTEM_ASPECTS.createAspect( "WEAPON_B" );  
  public final static Aspect WEAPON_C = WEAPON_SYSTEM_ASPECTS.createAspect( "WEAPON_C" );`
 
 Or implemented as an Enum:
