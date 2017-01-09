@@ -33,7 +33,7 @@ Or implemented as an Enum:
         }
     }
 
-Now a ship entity can make use of a specified ESpaceShip entity component where all the ships attributes are defined and also the weapon system aspects
+Now a ship entity can make use of a specified ESpaceShip entity component where all the ships attributes are defined and also our weapon system aspects
 
     public class ESpaceShip extends EntityComponent {
 
