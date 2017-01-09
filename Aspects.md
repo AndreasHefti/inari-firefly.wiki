@@ -12,7 +12,7 @@ First we create the AspectGroup that defined the group for all Aspects of the di
 
 Or implemented as an Enum:
 
-    public enum WaponSystemAspect implements Aspect {
+    public enum WeaponSystemAspect implements Aspect {
         WEAPON_A,
         WEAPON_B,
         WEAPON_C;
@@ -55,11 +55,11 @@ Now a ship entity can make use of a specified ESpaceShip entity component where 
             weaponSystems.contains( aspect );
         }
 
-        public final boolean allWeaponSystemaActive( Aspects aspects ) {
+        public final boolean allWeaponSystemsActive( Aspects aspects ) {
             weaponSystems.include( aspect );
         }
 
-        public final boolean anyWeaponSystemaActive( Aspects aspects ) {
+        public final boolean anyWeaponSystemsActive( Aspects aspects ) {
             weaponSystems.intersects( aspect );
         }
 
