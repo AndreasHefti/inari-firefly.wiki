@@ -33,4 +33,36 @@ Or implemented as an Enum:
         }
     }
 
+Now a ship entity can make use of a specified ESpaceShip entity component where all the ships attributes are defined and also the weapon system aspects
+
+    public class ESpaceShip extends EntityComponent {
+
+        ...
+
+        private final Aspects weaponSystems = WEAPON_SYSTEM_ASPECTS.createAspects();
+
+        ...
+
+        public final void activateWeaponSystem( Aspect aspect ) {
+            weaponSystems.set( aspect );
+        }
+
+        public final void deactivateWeaponSystem( Aspect aspect ) {
+            weaponSystems.reset( aspect );
+        }
+
+        public final boolean isWeaponSystemActive( Aspect aspect ) {
+            weaponSystems.contains( aspect );
+        }
+
+        public final boolean allWeaponSystemaActive( Aspects aspects ) {
+            weaponSystems.include( aspect );
+        }
+
+        public final boolean anyWeaponSystemaActive( Aspects aspects ) {
+            weaponSystems.intersects( aspect );
+        }
+
+        ...
+    }
  
