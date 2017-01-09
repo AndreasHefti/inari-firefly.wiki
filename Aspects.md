@@ -1,4 +1,4 @@
-Aspects in Firefly are binary aspects that can be defined within a group (AspectGroup) and used with Components or Entities. Internally Aspects are implemented within a BitSet for fast access.
+Aspects in Firefly are binary aspects that can be defined within a group (AspectGroup) and used with Components or Entities. Internally Aspects are implemented within a BitSet for fast access and low memory footprint.
 
 For a simple Example think about a game object like a space-ship that can have several different weapon-systems. They may be activated for a ship. In this use-case you can define the weapon-systems as an AspectGroup and each weapon-system as an Aspect of the ship that is either activated or not. 
 
